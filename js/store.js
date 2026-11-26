@@ -98,8 +98,9 @@ window.Store = (() => {
   }
   const safe = p => p && p.catch && p.catch(e => console.warn('Sinkron gagal:', e));
 
-  async function cloudSignIn(email, pw) { await fb.A.signInWithEmailAndPassword(fb.auth, email, pw); user = fb.auth.currentUser; await pull(); }
-  async function cloudRegister(email, pw) { await fb.A.createUserWithEmailAndPassword(fb.auth, email, pw); user = fb.auth.currentUser; await pull(); }
+  const needFb = () => { if (!fb) throw new Error('Tidak terhubung ke server. Cek koneksi internet lalu muat ulang halaman.'); };
+  async function cloudSignIn(email, pw) { needFb(); await fb.A.signInWithEmailAndPassword(fb.auth, email, pw); user = fb.auth.currentUser; await pull(); }
+  async function cloudRegister(email, pw) { needFb(); await fb.A.createUserWithEmailAndPassword(fb.auth, email, pw); user = fb.auth.currentUser; await pull(); }
   async function cloudSignOut() { await fb.A.signOut(fb.auth); user = null; state = empty(); persist(); }
 
   /* ---------------- API utama ---------------- */
