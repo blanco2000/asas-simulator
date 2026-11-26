@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Asesmen Sumatif Akhir Semester Simulator — SD Insan Kamil</title>
+  <meta name="description" content="Simulator latihan Asesmen Sumatif Akhir Semester SD Insan Kamil bergaya game" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@500;700;800;900&family=Noto+Sans+Sundanese&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-stars" id="bgStars"></div>
+  <main id="app" class="app"></main>
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root"></div>
+  <canvas id="confetti"></canvas>
+
+  <!-- Konfigurasi (nama sekolah, kelas, Firebase opsional) -->
+  <script src="config.js"></script>
+
+  <!-- Bank soal per mata pelajaran -->
+  <script src="data/pai.js"></script>
+  <script src="data/pancasila.js"></script>
+  <script src="data/bindonesia.js"></script>
+  <script src="data/ipas.js"></script>
+  <script src="data/binggris.js"></script>
+  <script src="data/bsunda.js"></script>
+  <script src="data/sbdp.js"></script>
+  <script src="data/matematika.js"></script>
+  <script src="data/barab.js"></script>
+
+  <!-- Rangkuman materi (fitur Belajar) -->
+  <script src="data/materi/pai.js"></script>
+  <script src="data/materi/pancasila.js"></script>
+  <script src="data/materi/bindonesia.js"></script>
+  <script src="data/materi/ipas.js"></script>
+  <script src="data/materi/binggris.js"></script>
+  <script src="data/materi/bsunda.js"></script>
+  <script src="data/materi/sbdp.js"></script>
+  <script src="data/materi/matematika.js"></script>
+  <script src="data/materi/barab.js"></script>
+
+  <!-- Aplikasi -->
+  <script src="js/sound.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
