@@ -20,7 +20,14 @@ window.APP_CONFIG = {
    Isi config    -> data tersimpan online, orang tua bisa memantau
                     dari HP/laptop lain. Lihat README.md bagian "Firebase".
    --------------------------------------------------------- */
-window.FIREBASE_CONFIG = null;
+window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyATehH4u19YdCUd8XCQf1giXxB63RbzEcQ",
+  authDomain: "asas-simulator.firebaseapp.com",
+  projectId: "asas-simulator",
+  storageBucket: "asas-simulator.firebasestorage.app",
+  messagingSenderId: "183331973916",
+  appId: "1:183331973916:web:80fb5add5d99716ce068d9"
+};
 /* Contoh:
 window.FIREBASE_CONFIG = {
   apiKey: "AIza....",
